@@ -1,5 +1,3 @@
-# CommonWealth - Introduction to Data Science Simulation
-
 # Commonwealth Bank — Introduction to Data Science (Forage Simulation)
 
 Portfolio repository documenting my completed [Commonwealth Bank Introduction to Data Science](https://www.theforage.com/simulations) job simulation on [Forage](https://www.theforage.com/simulations). Across the simulation, I applied data management practices for Commonwealth Bank's data science team, built data aggregation workflows to extract decision-ready insights, anonymised personal data for privacy compliance, proposed a social media analysis approach for **InsightSpark**, and designed a normalized relational database for X/Twitter engagement tracking.
