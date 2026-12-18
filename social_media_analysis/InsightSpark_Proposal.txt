@@ -1,0 +1,21 @@
+Proposal: Enriching Insight Spark's Database with CommBank Social Media Intelligence
+
+Public social media data provides real-time signals that complement structured banking records, supporting marketing, brand monitoring, customer experience tracking, and strategic decision-making. In the Commonwealth Bank Social Media Dataset, audience engagement is strongest around digital banking, fraud and scams, security education, and financial well-being, with text + image and text + video formats outperforming other post types.
+
+Key Findings & Sentiment
+
+Regarding customers, my findings show that they engage the most with topics on digital banking, fraud and scams, security education, and financial well-being. These topics have the highest engagement and views. This means the bank will prioritize these topics the most in its posts.
+
+My sentiment analysis findings show that most customers have a positive reaction to fraud and scams in that they are able to spot most of them and not engage because of the financial education the bank has provided. They have a negative reaction to the digital banking platform, as some say it crashes sometimes, has issues, and could use some improvement.
+
+The bank mostly responds to posts where they are mentioned or to their original posts. Topic-wise, they respond to digital banking, fraud and scams, and financial well-being. If the post intends to educate, provide feedback on a feature, a praise/complaint, or ask a question, they also respond to those.
+
+My findings did not show any correlation between the customers' sentiments or the topics discussed and the days of the week. There was no spike or dip on any particular day of the week, and the data was fairly normal throughout.
+
+The data also shows that the customers engage with content that has text + image and text + video the most. So the marketing team should use this format for their campaigns and promotional materials.
+
+The product that needs close monitoring is the CommBank app; most customers' complaints and requests revolve around digital banking. The app should be checked against the complaints and the issues resolved to ensure a smooth experience for the customers.
+
+Security concerns addressed by the customers revolve around scam reports, but the insights are mostly positive, praising the educational content posted on scams that has saved them from being victims.
+
+In conclusion, social media is a really powerful tool and should be used effectively to benefit the business.
